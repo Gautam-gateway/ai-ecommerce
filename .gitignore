@@ -1,0 +1,25 @@
+# Django / Python
+__pycache__/
+*.pyc
+ecommerce_env/
+db.sqlite3
+.env
+media/
+staticfiles/
+
+# React
+node_modules/
+build/
+.pnp
+.pnp.js
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE / Editor folders
+.vscode/
+.idea/.env
+*.env
+.env
+*.env
